@@ -34,6 +34,30 @@ The objective is to identify key business trends, evaluate financial performance
 - Classified 82 orders with unconfirmed countries as Unknown.
 - Excluded unknown countries from geographic rankings while retaining their financial contribution to overall KPIs.
 
+  
+## Dashboard & Visualizations
+
+### Sales Performance Overview
+
+![Sales Dashboard](sales-dashboard.png)
+
+### Product Performance Analysis
+
+![Product Analysis](product-analysis.png)
+
+### Geographic & Shipping Analysis
+
+![Geographic Analysis](geographic-analysis.png)
+
+### Monthly Revenue Trend
+
+![Monthly Revenue](monthly-revenue.png)
+
+### ABC Analysis
+
+![ABC Analysis](abc-analysis.png)
+
+
 ## Key Performance Indicators
 
 | Metric | Value |
